@@ -4,3 +4,5 @@ playwright
 pybase64
 asyncio
 aiohttp
+rpaframework
+pandas
